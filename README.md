@@ -67,13 +67,3 @@ python app5_lane_detection/lane_detection.py
 | T | Train model (App 4) |
 
 ---
-
-## Notes for App 1 (YOLOv3)
-- First run downloads `yolov3.weights` (~236 MB) automatically
-- If download is slow, you can manually place `yolov3.weights` in the `app1_object_detection/` folder
-- Download from: https://pjreddie.com/media/files/yolov3.weights
-
-## Notes for App 4 (HOG+SVM)
-- Runs in HOG visualization demo mode without training data
-- To train: Press 1-5 to select class → C to capture 30+ samples → T to train
-- Recognizes 5 hand gestures: fist, open_hand, peace, thumbs_up, pointing
